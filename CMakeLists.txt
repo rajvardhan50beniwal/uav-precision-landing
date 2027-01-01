@@ -22,8 +22,6 @@ if(BUILD_TESTING)
   ament_lint_auto_find_test_dependencies()
 endif()
 
-find_package(px4_msgs REQUIRED)
-
 add_executable(offboard_control_landing src/offboard_control_landing.cpp)
 ament_target_dependencies(offboard_control_landing rclcpp px4_msgs)
 
